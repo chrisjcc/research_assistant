@@ -37,7 +37,7 @@ dev = [
 
     # Linting / formatting
     "flake8==7.3.0",
-    "black==25.9.0",
+    "black==25.11.0",
     "isort==7.0.0",
     "ruff==0.14.2",
     "lxml==6.0.2",
