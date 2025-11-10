@@ -203,7 +203,7 @@ jobs:
 
       - name: Upload assets to Release
         if: needs.create-release.outputs.upload_url != ''
-        uses: softprops/action-gh-release@v1
+        uses: softprops/action-gh-release@v2
         with:
           files: dist/*
 
