@@ -33,7 +33,7 @@ dev = [
     "vcrpy>=7.0.0",
 
     # Type checking
-    "mypy==1.18.2",
+    "mypy==1.19.0",
 
     # Linting / formatting
     "flake8==7.3.0",
