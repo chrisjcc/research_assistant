@@ -39,7 +39,7 @@ dev = [
     "flake8==7.3.0",
     "black==25.9.0",
     "isort==7.0.0",
-    "ruff==0.14.2",
+    "ruff==0.14.10",
     "lxml==6.0.2",
 
     # Pre-commit hooks
